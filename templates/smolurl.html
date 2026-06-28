@@ -1,0 +1,14 @@
+
+{% extends "base.html" %}
+
+{% set title = "SmolURL" %}
+
+{% block main %}
+<form hx-post="/smolurl/">
+    <label>
+        Url to shorten:
+        <input type="url" name="url"/>
+    </label>
+    <input type="submit"/>
+<form>
+{% endblock main %}
